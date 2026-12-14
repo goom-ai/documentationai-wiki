@@ -16,7 +16,7 @@ info:
     - Organization keys use the organization's shared credits.
 
     Fair use:
-    - Up to 60 calls a minute, 600 an hour, 2,000 a day, and 10 at the same time, per person.
+    - Up to 120 calls a minute, 1,500 an hour, 5,000 a day, and 20 at the same time, per person.
     - Your API keys and your AI assistants connected through MCP share these limits.
     - Enterprise plans have no fair-use limits.
   contact:
@@ -651,13 +651,13 @@ components:
               summary: Fair-use limit reached
               value:
                 error: Too many requests
-                message: 'Fair-use limit reached: at most 60 calls per minute. Try again in 12s.'
+                message: 'Fair-use limit reached: at most 120 calls per minute. Try again in 12s.'
                 retry_after_seconds: 12
             atOnce:
               summary: Too many calls at the same time
               value:
                 error: Too many requests
-                message: 'Too many calls at once: at most 10 can run at the same time. Wait for some to finish, then try again.'
+                message: 'Too many calls at once: at most 20 can run at the same time. Wait for some to finish, then try again.'
     InternalServerError:
       description: Internal Server Error. Something went wrong on our side. Try again later.
       content:
