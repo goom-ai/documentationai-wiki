@@ -605,5 +605,8 @@
     }
   },
   "template": "atlas",
-  "title": "Paperguide Help Center"
+  "title": "Paperguide Help Center",
+  "background": {
+    "decoration": "gradient"
+  }
 }

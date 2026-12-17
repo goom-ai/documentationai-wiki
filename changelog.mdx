@@ -2,6 +2,61 @@
 title: Changelog
 description: Release history and updates for Paperguide platform
 ---
+<Update label="17 December, 2026" tags={["improvement"]}>
+  ## Load more papers in Research Agent
+
+  In every search task, the agent bases its answer on the top 20 papers. You can now go beyond those and browse more of what the search found.
+
+  **How to use it**
+
+  1. Run a search task and open the papers list beside the chat.
+  2. Scroll to the bottom and click **Load more**.
+  3. The next 20 papers are added to the list. Click again to keep going.
+
+  **What you can do with them**
+
+  - Click a title to read the paper's details.
+  - Select papers and add them to your references.
+  - Use **Save references** or export the list as BibTeX, CSV or Excel. This covers the papers you've loaded.
+
+  <Callout kind="tip" collapsed="false">
+    Loading more papers doesn't change the answer. If you find an important paper further down, save it to your references, then type **@** in the chat to mention it in a follow-up question.
+  </Callout>
+</Update>
+
+<Update label="11 December, 2026" tags={["new feature"]}>
+  ## Attach your files in Research Agent
+
+  You can now bring your own data and drafts into Research Agent, not only PDFs. Upload a file and ask the agent to work with it.
+
+  **Supported files**
+
+  | File type    | Formats             |
+  | ------------ | ------------------- |
+  | Spreadsheets | CSV, TSV, XLSX, XLS |
+  | Documents    | Word (DOCX), PDF    |
+  | Images       | PNG, JPG, WebP      |
+
+  **How to attach**
+
+  Click **+** → **Add or upload files**, or drag and drop files into the chat box. You can also paste them. Then type your task and send it.
+
+  **Things you can try**
+
+  - **Spreadsheets:** "Summarize the main trends in this data and chart them."
+  - **Word drafts:** "Find research that supports or challenges the claims in my draft, and add citations."
+  - **Images:** "Explain what this figure shows and find related studies."
+  - **Several files:** "Compare the results in my spreadsheet with the findings in these papers."
+
+  **Check where answers come from**
+
+  Citations show what the agent used from your files. For Word documents and spreadsheets, click a citation to open the file with the exact text it referred to highlighted.
+
+  <Callout kind="tip" collapsed="false">
+    For better results, say what the file contains and what you want back, such as a summary, a comparison table or a chart. Use clear column headings in your spreadsheets.
+  </Callout>
+</Update>
+
 <Update label="2 December, 2026" tags={["improvement"]}>
   ## API calls now use AI credits
 
@@ -623,4 +678,3 @@ description: Release history and updates for Paperguide platform
 
   This can help you complete in minutes what might normally take weeks of manual work.
 </Update>
-
