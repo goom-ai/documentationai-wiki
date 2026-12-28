@@ -33,9 +33,9 @@
                 "icon": "lucide-building-2"
               },
               {
-                "title": "Clinical Trials",
-                "path": "clinical-trials",
-                "icon": "lucide-flask-conical"
+                "title": "Paperguide Database",
+                "path": "paperguide-database",
+                "icon": "lucide-database"
               }
             ],
             "icon": "rocket"
