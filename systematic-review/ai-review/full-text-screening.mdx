@@ -27,10 +27,10 @@ The workflow is the same. What changes is what AI reads and how firm the decisio
 
 |                   | Title & Abstract Screening  | Full Text Screening                                          |
 | ----------------- | --------------------------- | ------------------------------------------------------------ |
-| **What AI reads** | Title and abstract only     | The full PDF                                                 |
+| **What AI reads** | Title and abstract only     | The full PDF, or a clinical trial's registry record          |
 | **Decision**      | Include, Exclude, or Maybe  | Include or Exclude                                           |
 | **Evidence**      | Sentences from the abstract | Statements from the full text, with page or section location |
-| **PDF required**  | No                          | Yes                                                          |
+| **PDF required**  | No                          | Yes, except for clinical trials                              |
 
 Abstract screening is deliberately sensitive: it keeps anything it cannot rule out. Full text screening is confirmatory. The full paper should contain everything needed to reach a final answer, so there is no Maybe at this stage. Every paper ends up either included or excluded.
 
@@ -41,6 +41,10 @@ This is also where criteria that depend on detail get settled: methodology, part
 Every paper marked **Included** or **Maybe** in abstract screening carries forward. Excluded papers stop at the previous stage.
 
 Each paper needs a full text PDF. Paperguide fetches open-access PDFs for you. Papers it cannot get a PDF for go to the **PDF Missing** tab and wait there until a PDF is attached. They are not excluded on their merits, only set aside because there was nothing to read.
+
+<Callout kind="info" collapsed="false">
+  **Clinical trials do not need a PDF.** A clinical trial is screened from its record on ClinicalTrials.gov. When you open one, you see its record instead of a PDF, with the supporting quotes highlighted. See [Screening and reading trials](/systematic-review/papers#screening-and-reading-trials).
+</Callout>
 
 ## Before you start
 

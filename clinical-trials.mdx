@@ -1,0 +1,101 @@
+---
+title: Clinical Trials
+description: >-
+  Search, read, and cite clinical trials from ClinicalTrials.gov in the Research
+  Agent, AI Search, and your systematic reviews.
+---
+## What you can do with clinical trials
+
+Paperguide includes about 615,000 clinical trials from ClinicalTrials.gov, the public registry run by the U.S. National Library of Medicine. You can work with them the same way you work with papers:
+
+- **Ask questions** and get answers that draw on clinical trials as well as papers.
+- **Search** for trials with a question or with keywords.
+- **Add trials to a systematic review**, then screen them and extract data from them.
+- **Open any trial** to read its full record and see the papers published from it.
+- **Cite trials** in your reports and documents.
+- **Export** a list of trials to a spreadsheet.
+
+## Where the data comes from
+
+Every trial comes from ClinicalTrials.gov. Paperguide picks up new and updated trials once a day, at about **3:00 PM UTC (8:30 PM IST)**. That is about an hour after ClinicalTrials.gov finishes its own daily update, so changes made there usually reach Paperguide the same day.
+
+Paperguide lays out each record so it is easier to read. Contact details and site addresses are left out. To see the original record, open the trial and click **View on ClinicalTrials.gov**.
+
+## Ask the Research Agent about clinical trials
+
+The [Research Agent](/research-agent), [AI Search](/ai-search), [Literature Review](/literature-review-agent), and [Research Gap Finder](/research-agent#research-gap-finder) can all search clinical trials. **Clinical trials** is one of the sources below the question box, and it is on by default.
+
+- To leave trials out, click the sources button and turn **Clinical trials** off.
+- To search only trials, turn every other source off.
+
+When the agent searches trials, you see a **Searched ClinicalTrials.gov** step in its answer, with the reason it searched. Trials it uses are cited just like papers. Click a citation to see the exact sentence it relies on, highlighted in the trial's record.
+
+<Callout kind="info" collapsed="false">
+  Clinical trials are not available in the AI Writer, or in AI Search chats you started before clinical trials were added. Start a new chat to include them.
+</Callout>
+
+### Narrow down the trials it searches
+
+Click **Filters** below the question box, then open the **Clinical trials** tab. Your filters apply to every trial search the agent runs for your question.
+
+| Filter                 | What it keeps                                                                                       |
+| ---------------------- | --------------------------------------------------------------------------------------------------- |
+| **Recruitment status** | Trials with the statuses you pick, such as Recruiting, Completed, or Terminated                     |
+| **Phase**              | Early phase 1, or phases 1 to 4                                                                     |
+| **Study type**         | Interventional, Observational, or Expanded access                                                   |
+| **Has posted results** | Only trials that have results on ClinicalTrials.gov                                                 |
+| **Start year**         | Trials that started within the years you enter                                                      |
+| **Age group**          | Trials open to children (under 18), adults (18 to 64), or older adults (65 and over)                |
+| **Sex**                | Trials that include female or male participants. Tick **Only clinical trials limited to this sex** to leave out trials open to both. |
+| **Country**            | Trials with at least one site in the countries you pick                                             |
+
+## Search for trials with keywords
+
+Use a keyword search when you need an exact, repeatable search string.
+
+1. In **AI Search**, switch to **Keyword**.
+2. Click the sources button and choose **Clinical trials**.
+3. Type your search string. Use **AND**, **OR**, and **NOT** the same way you would for papers. See [Keyword search](/ai-search#keyword-search) for the full syntax.
+
+The field tags work for trials too: `[ti]` searches a trial's short and official titles, and `[ab]` searches its brief summary and detailed description.
+
+A keyword search looks in either papers or clinical trials, not both at once. Run two searches if you need both.
+
+## Open a trial
+
+Click **View** on a trial card, or click a trial citation, to open the trial panel. It has three tabs:
+
+- **Overview**: the key facts at a glance, including status, phase, design, enrollment, dates, sponsor, conditions, interventions, and countries.
+- **Study details**: the full record, including the description, arms and interventions, eligibility, planned outcomes, and results when the trial has posted them.
+- **Publications**: papers in Paperguide that ClinicalTrials.gov links to this trial. They are grouped into results publications, background publications, and other papers that list the trial's NCT ID.
+
+From the panel you can also:
+
+- Click **Copy NCT ID** to copy the trial's ID.
+- Click **View on ClinicalTrials.gov** to open the original record.
+- Click **Ask agent** to put the trial in your question box, so you can ask about it directly. For example: "What were the primary outcomes of this trial?"
+
+## Export a list of trials
+
+When the agent finds trials, its answer shows a **Clinical trials** card with the number found. Open it to see the full list, and click **Load more** for further results.
+
+To download the list, click the export icon (its tooltip reads **Export clinical trials**) and choose **BibTeX**, **CSV**, or **Excel**. A CSV or Excel file has one row per trial, with its NCT ID, title, status, phase, study type, sponsor, conditions, interventions, enrollment, key dates, whether results are posted, and a link to the trial on ClinicalTrials.gov.
+
+## Clinical trials in a systematic review
+
+You can include clinical trials in a [systematic review](/systematic-review/overview) next to your papers:
+
+- **Add trials** by pasting NCT IDs, with an AI Search, or with a keyword search. See [Adding clinical trials](/systematic-review/papers#adding-clinical-trials).
+- **Screen them** in title and abstract screening and full text screening. A trial is screened from its registry record, so it **does not need a PDF**.
+- **Extract data** from them in Data Extraction, also from the registry record.
+- **Report** on them. Trials are counted in the PRISMA diagram and cited in the report with your papers.
+
+## How trials are cited
+
+A trial is cited as a page on ClinicalTrials.gov. The citation includes the trial's title, its NCT ID, the lead sponsor, the date it was first posted, and a link to the record. Trials appear in your reference lists with your papers, in the citation style you choose.
+
+Wherever Paperguide shows a trial's record, a source line tells you when ClinicalTrials.gov last updated it and when Paperguide last refreshed it, so you always know how current it is.
+
+## AI credits
+
+Searching and reading clinical trials uses [AI credits](/ai-credits) the same way papers do. There is no extra charge for trials.
