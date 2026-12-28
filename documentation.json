@@ -31,6 +31,11 @@
                 "title": "Organization & Workspaces",
                 "path": "organizations-workspaces",
                 "icon": "lucide-building-2"
+              },
+              {
+                "title": "Paperguide Database",
+                "path": "paperguide-database",
+                "icon": "lucide-database"
               }
             ],
             "icon": "rocket"

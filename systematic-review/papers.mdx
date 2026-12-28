@@ -18,7 +18,9 @@ In an AI Review, **Start AI Screening** is what starts screening. Until then, yo
 
 ## Importing papers
 
-There are three ways to add papers: **AI Search**, **Keyword search**, and **Reference manager**. Select **Add Papers** to choose one. Most reviews use more than one. Full Access and Review members can add papers.
+There are four ways to add papers: **AI Search**, **Keyword search**, **Reference manager**, and **Import clinical trials**. Select **Add Papers** to choose one. Most reviews use more than one. Full Access and Review members can add papers.
+
+AI Search and Keyword search can also look in clinical trials instead of papers. See [Adding clinical trials](#adding-clinical-trials) below.
 
 ### AI Search
 
@@ -53,6 +55,51 @@ Add papers you have already collected. Your Paperguide reference manager imports
 
 This is the faster route when your project already has a reading set, and it means you are not searching for papers you have found before.
 
+## Adding clinical trials
+
+You can add clinical trials from ClinicalTrials.gov to your review, next to your papers. Once added, a trial goes through screening, extraction, and the report just like a paper. You can add trials in two ways: paste their NCT IDs, or search for them.
+
+### Paste NCT IDs
+
+Use this when you already know which trials you want, for example from a search you ran on ClinicalTrials.gov.
+
+1. Select **Add Papers**, then **Import clinical trials**.
+2. Paste the NCT IDs. You can separate them with commas, spaces, or new lines, and paste up to 1,000 at a time.
+3. Select **Check IDs**. Paperguide shows how many trials it found and lists any IDs it could not use.
+4. Select **Add** to add the trials it found.
+
+The trials appear in the **Imported clinical trials** tab and in All Papers.
+
+If some IDs could not be added, the check tells you why:
+
+| Message                    | What it means                                                                                     |
+| -------------------------- | ------------------------------------------------------------------------------------------------- |
+| **Not valid NCT IDs**      | The ID is not in the right form. An NCT ID is "NCT" followed by 8 digits, such as NCT04184622.    |
+| **Not found**              | ClinicalTrials.gov has no trial with that ID.                                                     |
+| **Already imported**       | You have already imported this trial, so it is skipped.                                           |
+| **Not ready to add yet**   | The trial is very new and has not reached Paperguide yet. Paperguide picks up new trials once a day, so try again tomorrow. |
+
+If a trial is already in your review from another search, you can choose **Skip duplicates** to leave it out, or **Add anyways**. With **Add anyways**, the trial shows in the Imported clinical trials tab marked as a duplicate. It is not screened twice, and it is counted with the other duplicates in your PRISMA diagram.
+
+### Search for trials
+
+Both AI Search and Keyword search can look in clinical trials instead of papers.
+
+Next to the search box, click the button that shows **Research papers** and choose **Clinical trials**. Then:
+
+- **AI Search:** describe the condition and intervention you are looking for. Every trial the search finds is added, the same way papers are.
+- **Keyword search:** type your search string. The top matches by relevance are added, up to 1,000 trials.
+
+Both searches have their own clinical trial filters, such as recruitment status, phase, and whether results are posted. Set them before you search. See [Filter clinical trials](/research-agent#filter-clinical-trials) for the full list.
+
+Each search gets its own tab. A search can't be switched between papers and trials later, so start a new search instead.
+
+### Screening and reading trials
+
+You do not need a PDF for a clinical trial. In title and abstract screening and in full text screening, a trial is screened from its registry record on ClinicalTrials.gov.
+
+When you open a trial in your review, you see its record in three tabs: **Overview**, **Study details**, and **Publications**. The quotes behind each AI decision are highlighted in the record, so you can check them. See [Open a clinical trial](/research-agent#open-a-clinical-trial) for what each tab shows.
+
 ## Paper list
 
 The paper list shows every paper currently in your pool, organized into tabs by where it came from.
@@ -60,8 +107,9 @@ The paper list shows every paper currently in your pool, organized into tabs by 
 | Tab                       | What it holds                                                                                                                                                                    |
 | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **All Papers**            | Every paper in your review. Search results arrive here automatically. Papers from your reference manager arrive when you select them. This is the set that goes to screening.     |
-| **Per-search tabs**       | One tab per AI Search query or keyword search, showing what that specific search returned.                                                                                       |
+| **Per-search tabs**       | One tab per AI Search query or keyword search, for papers or clinical trials, showing what that search returned.                                                                                      |
 | **Reference manager tab** | The papers you selected from your library.                                                                                                                                       |
+| **Imported clinical trials** | The clinical trials you added by pasting NCT IDs.                                                                                                                         |
 
 Within any tab you can:
 
@@ -75,6 +123,8 @@ Within any tab you can:
 The same study often appears in more than one database, so a pooled set almost always contains duplicates.
 
 Paperguide detects them automatically across the **entire pooled set**, not just within each import, using DOI matching, title similarity, and metadata comparison.
+
+Clinical trials are matched only against other clinical trials, by their NCT ID. A trial is never treated as a duplicate of a paper, even when a paper reports that trial.
 
 Select **Review duplicates** to work through them. Only Full Access members can resolve duplicates.
 
